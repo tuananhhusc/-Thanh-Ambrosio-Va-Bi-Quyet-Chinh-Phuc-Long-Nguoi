@@ -44,14 +44,21 @@ npm run dev
 
 Mặc định Next.js phục vụ tại **http://localhost:3000**.
 
-### Build production
+### Build tĩnh (production / GitHub Pages)
 
 ```bash
 npm run build
-npm run start
 ```
 
-Lệnh `start` chạy server production sau khi đã `build`.
+Kết quả nằm trong **`out/`**. Xem nhanh trên máy:
+
+```bash
+npm run preview
+```
+
+(mở `http://localhost:3000`; với **`DEPLOY_TARGET=github-pages`** trong `.env.local` khi build thì URL sẽ có tiền tố repo — xem mục GitHub Pages.)
+
+Lệnh **`npm run start`** (Node server) **không** dùng cho bản export tĩnh; ưu tiên `preview` hoặc host `out/` trên Pages / CDN.
 
 ### Windows PowerShell
 

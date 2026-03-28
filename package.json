@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "preview": "npx --yes serve@14 out -p 3000",
     "start": "next start"
   },
   "dependencies": {
